@@ -35,9 +35,9 @@ On the deployment's **Data sources** page (deployment admins), for each of
 
 ## The records
 
-Each value is about a record your deployment holds, named by the BIS's key
-for its series as a symbol at the source `bis`: `bis:WS_CBPOL.D.<economy>`
-for a policy rate, `bis:WS_LONG_CPI.M.<economy>.628` for a price index. The
-platform does not seed them yet, and the plugin never makes one: the
-Datasets page's Records tab shows each as not held, reported missing, and
-its values wait until your deployment holds the record.
+Each value is about a record your deployment holds, named by the BIS's key for
+its series as a symbol at the source `bis`: `bis:WS_CBPOL.D.<economy>` for a
+policy rate, `bis:WS_LONG_CPI.M.<economy>.628` for a price index. The plugin
+never makes one: while your deployment does not hold one, the Datasets page's
+Records tab shows it as not held, reported missing, and its values wait until
+your deployment holds the record.

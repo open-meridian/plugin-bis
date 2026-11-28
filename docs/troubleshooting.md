@@ -11,7 +11,7 @@
 
 | What you see | What it means | What to do |
 |---|---|---|
-| **N records not held** | Your deployment holds no record for a series: the platform does not seed the BIS's yet | Nothing the plugin can do: it never makes a record. Its values are recorded once your deployment holds the record |
+| **N records not held** | Your deployment holds no record for a series | Nothing the plugin can do: it never makes a record. Its values are recorded once your deployment holds the record |
 | A record **not carried** | A policy rate whose money-market day count the plugin does not hold | Its rates are read and not recorded; a later version may carry it |
 | A value the plugin could not read | The API stated a value that is not a number, or in another unit | It is not recorded; the Datasets page lists it |
 
