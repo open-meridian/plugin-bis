@@ -2,6 +2,8 @@
 
 ## 0.1.1
 
+SDK 0.38.0, contract 31: runs on a core of contract 31, which refuses older plugins.
+
 Seven more economies' policy rates, each with a cited day count: Iceland,
 Serbia, Indonesia, Morocco and China on actual/360, simple; Türkiye on
 actual/365, simple (the simple rate, never the compounded one); the
