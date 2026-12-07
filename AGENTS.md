@@ -2,7 +2,7 @@
 
 The Bank for International Settlements' central bank policy rates and long
 consumer price series as an Open Meridian data plugin, in Python on the
-open-meridian SDK (0.36.0, contract 30). It runs beside a sidecar in a
+open-meridian SDK (0.38.0, contract 31). It runs beside a sidecar in a
 Meridian deployment and puts each economy's policy rate, each day, into the
 deployment's lake as rates (`bis_cbpol`), and each economy's consumer price
 level, each month, as the BIS's figures (`bis_long_cpi`). What it may
